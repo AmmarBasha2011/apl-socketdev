@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة socketdev للغة APL
 
 مكتبة socketdev للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `socketdev`.
